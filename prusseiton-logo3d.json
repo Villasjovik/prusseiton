@@ -1,0 +1,11 @@
+{
+  "svgPath": "prusseiton.svg",
+  "svgFilename": "prusseiton.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "exposure": 0.6,
+  "motion": "float-spin",
+  "useSvgColor": true,
+  "rotateSpeed": 0.3,
+  "source": "https://prusseiton.de/cdn/shop/files/B_76003_VJ_6_c297b9cb-beaf-4ac9-b6a4-82d186efc836.png"
+}
